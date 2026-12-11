@@ -1,0 +1,8 @@
+[package]
+name = "gv-secure-input"
+version = "0.1.0"
+edition = "2024"
+description = "GV-common offline secure input: self-written pinyin IME and a randomized on-screen keyboard model"
+
+[dependencies]
+getrandom = "0.4"
